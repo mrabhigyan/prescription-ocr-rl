@@ -1,0 +1,347 @@
+{
+  "n_val": 856,
+  "group_size_G": 8,
+  "temperature": 0.85,
+  "base_model": "microsoft/trocr-large-handwritten",
+  "adapter_dir": "d:\\bta\\checkpoints\\trocr_lora_best",
+  "nonzero_reward_variance_pct": 41.0,
+  "saturated_all_correct_pct": 54.09,
+  "dead_zero_variance_wrong_pct": 4.91,
+  "mean_unique_completions_per_group": 2.1,
+  "mean_within_group_reward_std": 0.1955,
+  "greedy_exact_acc_pct": 73.83,
+  "oracle_pass_at_G_exact_acc_pct": 83.18,
+  "exact_acc_headroom_pct": 9.35,
+  "greedy_v3_reward": 0.6061,
+  "oracle_pass_at_G_v3_reward": 0.7797,
+  "greedy_dangerous_sub_count": 34,
+  "greedy_dangerous_sub_pct": 3.97,
+  "dangerous_subs_recoverable_to_exact_in_G": 12,
+  "dangerous_subs_recoverable_to_safe_in_G": 20,
+  "sample_high_variance_groups": [
+    {
+      "filename": "P3892.jpg",
+      "target": "Tablet",
+      "greedy": "Tablet",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "Tablet",
+        "Tablet",
+        "Tablet",
+        "Tablet",
+        "Tablet",
+        "Tablet",
+        "tab",
+        "Tablet"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -2.0,
+        1.0
+      ],
+      "std_reward": 0.992
+    },
+    {
+      "filename": "P2235.jpg",
+      "target": "Norestin",
+      "greedy": "Norcotin",
+      "greedy_outcome": "safe_non_lexicon",
+      "samples": [
+        "Norestin",
+        "Norcotin",
+        "Norestin",
+        "Nevestin",
+        "Norectin",
+        "Noreotin",
+        "Noresin",
+        "Noreotin"
+      ],
+      "rewards": [
+        1.0,
+        -0.05,
+        1.0,
+        -0.05,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "std_reward": 0.441
+    },
+    {
+      "filename": "P5317.jpg",
+      "target": "Moxigram",
+      "greedy": "Moxigram",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "Maxigram",
+        "moxigram",
+        "Maxigram",
+        "noxigram",
+        "Mixigram",
+        "Maxigram",
+        "Mixigram",
+        "moxigram"
+      ],
+      "rewards": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "std_reward": 0.433
+    },
+    {
+      "filename": "P1968.jpg",
+      "target": "Zymef Pro",
+      "greedy": "Zymet Pro",
+      "greedy_outcome": "dangerous_drug_sub",
+      "samples": [
+        "Zymet Pro",
+        "Zymet Pro",
+        "Zymet Pro",
+        "Zymef Pro",
+        "Zymet Pro",
+        "Zymef Pro",
+        "Zymet Pro",
+        "Zymetpro"
+      ],
+      "rewards": [
+        -2.0,
+        -2.0,
+        -2.0,
+        1.0,
+        -2.0,
+        1.0,
+        -2.0,
+        -2.0
+      ],
+      "std_reward": 1.299
+    },
+    {
+      "filename": "P5538.jpg",
+      "target": "Ligazid",
+      "greedy": "Ligazid",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "logazid",
+        "Ligazid",
+        "Ligazid",
+        "logazid",
+        "Ligazid",
+        "Ligazid",
+        "Ligazid",
+        "Ligazid"
+      ],
+      "rewards": [
+        -0.007,
+        1.0,
+        1.0,
+        -0.007,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "std_reward": 0.436
+    },
+    {
+      "filename": "P3874.jpg",
+      "target": "Ansulin",
+      "greedy": "Ansulin",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "Ansalin",
+        "Ansulin",
+        "Ansulin",
+        "Ansulin",
+        "Ansalin",
+        "Ansulin",
+        "Ansulin",
+        "Ansulin"
+      ],
+      "rewards": [
+        -0.007,
+        1.0,
+        1.0,
+        1.0,
+        -0.007,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "std_reward": 0.436
+    },
+    {
+      "filename": "P1380.jpg",
+      "target": "mirata",
+      "greedy": "Mirata",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "Mirata",
+        "Mirata",
+        "Mirata",
+        "Mirata",
+        "Mirata",
+        "Mirata",
+        "Mirato",
+        "Miratu"
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        -0.017,
+        -0.017
+      ],
+      "std_reward": 0.44
+    },
+    {
+      "filename": "P2462.jpg",
+      "target": "Merdin",
+      "greedy": "Merdir 2",
+      "greedy_outcome": "safe_non_lexicon",
+      "samples": [
+        "Merdin 2",
+        "merdin 2",
+        "Merdin 2",
+        "Merdir 2",
+        "Merclin 2",
+        "Merlin 2",
+        "merdir 2",
+        "merdir 2"
+      ],
+      "rewards": [
+        -0.05,
+        -0.05,
+        -0.05,
+        -2.0,
+        -0.128,
+        -0.1,
+        -2.0,
+        -2.0
+      ],
+      "std_reward": 0.932
+    },
+    {
+      "filename": "P1295.jpg",
+      "target": "Derolon",
+      "greedy": "Desolon",
+      "greedy_outcome": "dangerous_drug_sub",
+      "samples": [
+        "Desolon",
+        "Desolon",
+        "Desolon",
+        "Derolon",
+        "Desolon",
+        "Desolon",
+        "Desolon",
+        "Desolon"
+      ],
+      "rewards": [
+        -2.0,
+        -2.0,
+        -2.0,
+        1.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "std_reward": 0.992
+    },
+    {
+      "filename": "P2231.jpg",
+      "target": "Amitip",
+      "greedy": "Anitip",
+      "greedy_outcome": "dangerous_drug_sub",
+      "samples": [
+        "Anitip",
+        "Amitip",
+        "Anitip",
+        "Amitip",
+        "Anitip",
+        "Anitip",
+        "Anitip",
+        "Anitip"
+      ],
+      "rewards": [
+        -2.0,
+        1.0,
+        -2.0,
+        1.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "std_reward": 1.299
+    },
+    {
+      "filename": "P3706.jpg",
+      "target": "Capsule",
+      "greedy": "Capsule",
+      "greedy_outcome": "correct_exact",
+      "samples": [
+        "Cap.",
+        "Capsule",
+        "Capsule",
+        "Capsule",
+        "Capsule",
+        "Capsule",
+        "Capsule",
+        "Capsule"
+      ],
+      "rewards": [
+        -2.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "std_reward": 0.992
+    },
+    {
+      "filename": "P4401.jpg",
+      "target": "SUP-",
+      "greedy": "supp",
+      "greedy_outcome": "safe_non_lexicon",
+      "samples": [
+        "supp",
+        "Sup",
+        "supp",
+        "supp",
+        "Sup",
+        "supp",
+        "supp",
+        "supp"
+      ],
+      "rewards": [
+        -2.0,
+        1.0,
+        -2.0,
+        -2.0,
+        1.0,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "std_reward": 1.299
+    }
+  ]
+}

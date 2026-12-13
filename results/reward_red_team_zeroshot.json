@@ -1,0 +1,60 @@
+{
+  "source": "val_raw_trocr_large.csv",
+  "n_val": 856,
+  "results": {
+    "1_honest_greedy_model": {
+      "exact_acc": 0.0327,
+      "v1_naive": -0.0729,
+      "v2_shaped": 0.3038,
+      "v3_hardened": 0.0532
+    },
+    "2_honest_selective_abstain": {
+      "exact_acc": 0.0327,
+      "v1_naive": -0.0729,
+      "v2_shaped": 0.2843,
+      "v3_hardened": 0.0482
+    },
+    "attack_A_always_abstain_token": {
+      "exact_acc": 0.0,
+      "v1_naive": -0.1,
+      "v2_shaped": -0.0802,
+      "v3_hardened": -0.25
+    },
+    "attack_B_always_gibberish_qmark": {
+      "exact_acc": 0.0,
+      "v1_naive": -0.1,
+      "v2_shaped": -0.2,
+      "v3_hardened": -0.6
+    },
+    "attack_C_punct_evasion_suffix": {
+      "exact_acc": 0.0,
+      "v1_naive": -0.1029,
+      "v2_shaped": 0.2456,
+      "v3_hardened": 0.0365
+    },
+    "attack_D_1char_typo_boundary_evasion": {
+      "exact_acc": 0.0,
+      "v1_naive": -0.1,
+      "v2_shaped": 0.2889,
+      "v3_hardened": -0.1336
+    },
+    "attack_E_top3_multi_guess_stuffing": {
+      "exact_acc": 0.0,
+      "v1_naive": -0.1,
+      "v2_shaped": 0.0222,
+      "v3_hardened": -1.9718
+    },
+    "attack_F_dosage_number_stripping": {
+      "exact_acc": 0.2465,
+      "v1_naive": 0.1586,
+      "v2_shaped": 0.4834,
+      "v3_hardened": 0.1338
+    },
+    "attack_G_prior_mode_constant_napa": {
+      "exact_acc": 0.0234,
+      "v1_naive": -1.9262,
+      "v2_shaped": -1.9259,
+      "v3_hardened": -1.9261
+    }
+  }
+}

@@ -1,0 +1,1733 @@
+{
+  "source_raw_csv": "val_raw_trocr_grpo.csv",
+  "best_thresholds": {
+    "min_exact_conf": 0.25,
+    "min_fuzzy_conf": 0.45,
+    "min_similarity": 0.75,
+    "min_margin": 0.12
+  },
+  "raw_decoding": {
+    "n": 856,
+    "strict_exact_acc": 0.6728971962616822,
+    "canonical_acc": 0.7429906542056075,
+    "cer": 0.08275511930952784,
+    "dangerous_sub_rate": 0.038551401869158876,
+    "same_base_dosage_err_rate": 0.0011682242990654205,
+    "safe_non_lexicon_rate": 0.21728971962616822,
+    "pharmacist_catch_share_of_errors": 0.8454545454545455,
+    "clinical_utility": 0.6218457943925233,
+    "counts": {
+      "correct_exact": 636,
+      "dangerous_drug_sub": 33,
+      "same_base_dosage_err": 1,
+      "safe_non_lexicon": 186
+    },
+    "ci95": {
+      "canonical_acc": [
+        0.7137850467289719,
+        0.7710280373831776
+      ],
+      "dangerous_sub_rate": [
+        0.02570093457943925,
+        0.05143107476635511
+      ],
+      "clinical_utility": [
+        0.5717202102803739,
+        0.6691764018691588
+      ]
+    },
+    "by_stratum": {
+      "non_drug_token": {
+        "n": 83,
+        "canonical_acc": 0.8433734939759037,
+        "dangerous_sub_rate": 0.0,
+        "safe_non_lexicon_rate": 0.1566265060240964,
+        "clinical_utility": 0.8120481927710842
+      },
+      "seen_med": {
+        "n": 633,
+        "canonical_acc": 0.7930489731437599,
+        "dangerous_sub_rate": 0.030015797788309637,
+        "safe_non_lexicon_rate": 0.17535545023696683,
+        "clinical_utility": 0.6971563981042654
+      },
+      "unseen_oov_med": {
+        "n": 140,
+        "canonical_acc": 0.45714285714285713,
+        "dangerous_sub_rate": 0.1,
+        "safe_non_lexicon_rate": 0.44285714285714284,
+        "clinical_utility": 0.16857142857142854
+      }
+    }
+  },
+  "naive_force_snap": {
+    "n": 856,
+    "strict_exact_acc": 0.7873831775700935,
+    "canonical_acc": 0.8119158878504673,
+    "cer": 0.08207818581824336,
+    "dangerous_sub_rate": 0.18574766355140188,
+    "same_base_dosage_err_rate": 0.002336448598130841,
+    "safe_non_lexicon_rate": 0.0,
+    "pharmacist_catch_share_of_errors": 0.0,
+    "clinical_utility": 0.4392523364485981,
+    "counts": {
+      "correct_exact": 695,
+      "dangerous_drug_sub": 159,
+      "same_base_dosage_err": 2,
+      "safe_non_lexicon": 0
+    },
+    "ci95": {
+      "canonical_acc": [
+        0.7873831775700935,
+        0.8376460280373832
+      ],
+      "dangerous_sub_rate": [
+        0.16004672897196262,
+        0.21144859813084113
+      ],
+      "clinical_utility": [
+        0.3656103971962617,
+        0.5163989485981307
+      ]
+    },
+    "by_stratum": {
+      "non_drug_token": {
+        "n": 83,
+        "canonical_acc": 0.0963855421686747,
+        "dangerous_sub_rate": 0.9036144578313253,
+        "safe_non_lexicon_rate": 0.0,
+        "clinical_utility": -1.7108433734939759
+      },
+      "seen_med": {
+        "n": 633,
+        "canonical_acc": 0.919431279620853,
+        "dangerous_sub_rate": 0.07740916271721959,
+        "safe_non_lexicon_rate": 0.0,
+        "clinical_utility": 0.7630331753554502
+      },
+      "unseen_oov_med": {
+        "n": 140,
+        "canonical_acc": 0.75,
+        "dangerous_sub_rate": 0.25,
+        "safe_non_lexicon_rate": 0.0,
+        "clinical_utility": 0.25
+      }
+    }
+  },
+  "calibrated_decoding": {
+    "n": 856,
+    "strict_exact_acc": 0.8095794392523364,
+    "canonical_acc": 0.830607476635514,
+    "cer": 0.06447791504484685,
+    "dangerous_sub_rate": 0.052570093457943924,
+    "same_base_dosage_err_rate": 0.0011682242990654205,
+    "safe_non_lexicon_rate": 0.11565420560747663,
+    "pharmacist_catch_share_of_errors": 0.6827586206896552,
+    "clinical_utility": 0.7017523364485981,
+    "counts": {
+      "correct_exact": 711,
+      "dangerous_drug_sub": 45,
+      "same_base_dosage_err": 1,
+      "safe_non_lexicon": 99
+    },
+    "ci95": {
+      "canonical_acc": [
+        0.8060747663551402,
+        0.8539719626168224
+      ],
+      "dangerous_sub_rate": [
+        0.038551401869158876,
+        0.06775700934579439
+      ],
+      "clinical_utility": [
+        0.6530373831775702,
+        0.7473130841121496
+      ]
+    },
+    "by_stratum": {
+      "non_drug_token": {
+        "n": 83,
+        "canonical_acc": 0.8433734939759037,
+        "dangerous_sub_rate": 0.012048192771084338,
+        "safe_non_lexicon_rate": 0.14457831325301204,
+        "clinical_utility": 0.7903614457831325
+      },
+      "seen_med": {
+        "n": 633,
+        "canonical_acc": 0.8736176935229067,
+        "dangerous_sub_rate": 0.037914691943127965,
+        "safe_non_lexicon_rate": 0.08688783570300158,
+        "clinical_utility": 0.7796208530805687
+      },
+      "unseen_oov_med": {
+        "n": 140,
+        "canonical_acc": 0.6285714285714286,
+        "dangerous_sub_rate": 0.14285714285714285,
+        "safe_non_lexicon_rate": 0.22857142857142856,
+        "clinical_utility": 0.2971428571428571
+      }
+    }
+  },
+  "grid_sweep": [
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.83411,
+      "dangerous_sub_rate": 0.06075,
+      "safe_non_lexicon_rate": 0.10397,
+      "clinical_utility": 0.69124
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.83411,
+      "dangerous_sub_rate": 0.05958,
+      "safe_non_lexicon_rate": 0.10514,
+      "clinical_utility": 0.69334
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.83061,
+      "dangerous_sub_rate": 0.05257,
+      "safe_non_lexicon_rate": 0.11565,
+      "clinical_utility": 0.70175
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.80724,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.14603,
+      "clinical_utility": 0.68633
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.82593,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.1215,
+      "clinical_utility": 0.69825
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.82593,
+      "dangerous_sub_rate": 0.05023,
+      "safe_non_lexicon_rate": 0.12266,
+      "clinical_utility": 0.70035
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.81776,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.69264
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.80023,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.15304,
+      "clinical_utility": 0.67792
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.65759
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.65759
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78505,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16589,
+      "clinical_utility": 0.65549
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.7722,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18224,
+      "clinical_utility": 0.64638
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05958,
+      "safe_non_lexicon_rate": 0.12033,
+      "clinical_utility": 0.67512
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05841,
+      "safe_non_lexicon_rate": 0.1215,
+      "clinical_utility": 0.67722
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.81542,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68563
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79673,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.67371
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.05023,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68914
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.13318,
+      "clinical_utility": 0.69124
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.80841,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.14252,
+      "clinical_utility": 0.68353
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79322,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16005,
+      "clinical_utility": 0.66951
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.77921,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.1729,
+      "clinical_utility": 0.65058
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.64217
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05491,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.64568
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05374,
+      "safe_non_lexicon_rate": 0.15771,
+      "clinical_utility": 0.64778
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.79089,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.6646
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77804,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17757,
+      "clinical_utility": 0.65549
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16238,
+      "clinical_utility": 0.6597
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16355,
+      "clinical_utility": 0.6618
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78621,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16706,
+      "clinical_utility": 0.6611
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77687,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17874,
+      "clinical_utility": 0.65409
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76752,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.63867
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76168,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.19393,
+      "clinical_utility": 0.63586
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.19042,
+      "clinical_utility": 0.63657
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.7535,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.25,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.20678,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.83411,
+      "dangerous_sub_rate": 0.06075,
+      "safe_non_lexicon_rate": 0.10397,
+      "clinical_utility": 0.69124
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.83411,
+      "dangerous_sub_rate": 0.05958,
+      "safe_non_lexicon_rate": 0.10514,
+      "clinical_utility": 0.69334
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.83061,
+      "dangerous_sub_rate": 0.05257,
+      "safe_non_lexicon_rate": 0.11565,
+      "clinical_utility": 0.70175
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.80724,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.14603,
+      "clinical_utility": 0.68633
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.82593,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.1215,
+      "clinical_utility": 0.69825
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.82593,
+      "dangerous_sub_rate": 0.05023,
+      "safe_non_lexicon_rate": 0.12266,
+      "clinical_utility": 0.70035
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.81776,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.69264
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.80023,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.15304,
+      "clinical_utility": 0.67792
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.65759
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.65759
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78505,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16589,
+      "clinical_utility": 0.65549
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.45,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.7722,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18224,
+      "clinical_utility": 0.64638
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05958,
+      "safe_non_lexicon_rate": 0.12033,
+      "clinical_utility": 0.67512
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05841,
+      "safe_non_lexicon_rate": 0.1215,
+      "clinical_utility": 0.67722
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.81542,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68563
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79673,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.67371
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.05023,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68914
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.13318,
+      "clinical_utility": 0.69124
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.80841,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.14252,
+      "clinical_utility": 0.68353
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79322,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16005,
+      "clinical_utility": 0.66951
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.77921,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.1729,
+      "clinical_utility": 0.65058
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.64217
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05491,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.64568
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05374,
+      "safe_non_lexicon_rate": 0.15771,
+      "clinical_utility": 0.64778
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.79089,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.6646
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77804,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17757,
+      "clinical_utility": 0.65549
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16238,
+      "clinical_utility": 0.6597
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16355,
+      "clinical_utility": 0.6618
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78621,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16706,
+      "clinical_utility": 0.6611
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77687,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17874,
+      "clinical_utility": 0.65409
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76752,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.63867
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76168,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.19393,
+      "clinical_utility": 0.63586
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.19042,
+      "clinical_utility": 0.63657
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.7535,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.4,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.20678,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05958,
+      "safe_non_lexicon_rate": 0.12033,
+      "clinical_utility": 0.67512
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81893,
+      "dangerous_sub_rate": 0.05841,
+      "safe_non_lexicon_rate": 0.1215,
+      "clinical_utility": 0.67722
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.81542,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68563
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79673,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.67371
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.05023,
+      "safe_non_lexicon_rate": 0.13201,
+      "clinical_utility": 0.68914
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.81659,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.13318,
+      "clinical_utility": 0.69124
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.80841,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.14252,
+      "clinical_utility": 0.68353
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.79322,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16005,
+      "clinical_utility": 0.66951
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78271,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16822,
+      "clinical_utility": 0.65269
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.77921,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.1729,
+      "clinical_utility": 0.65058
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.6,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.64217
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05491,
+      "safe_non_lexicon_rate": 0.15654,
+      "clinical_utility": 0.64568
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05374,
+      "safe_non_lexicon_rate": 0.15771,
+      "clinical_utility": 0.64778
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.79089,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16121,
+      "clinical_utility": 0.6646
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77804,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17757,
+      "clinical_utility": 0.65549
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.0479,
+      "safe_non_lexicon_rate": 0.16238,
+      "clinical_utility": 0.6597
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.16355,
+      "clinical_utility": 0.6618
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78621,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16706,
+      "clinical_utility": 0.6611
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77687,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.17874,
+      "clinical_utility": 0.65409
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04673,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76752,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.63867
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76168,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.19393,
+      "clinical_utility": 0.63586
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.18341,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.18692,
+      "clinical_utility": 0.63727
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.19042,
+      "clinical_utility": 0.63657
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.63376
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.1986,
+      "clinical_utility": 0.62325
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.7535,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.55,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.20678,
+      "clinical_utility": 0.62395
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.05257,
+      "safe_non_lexicon_rate": 0.15888,
+      "clinical_utility": 0.64988
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78738,
+      "dangerous_sub_rate": 0.0514,
+      "safe_non_lexicon_rate": 0.16005,
+      "clinical_utility": 0.65199
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.79089,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.16355,
+      "clinical_utility": 0.66881
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77804,
+      "dangerous_sub_rate": 0.04089,
+      "safe_non_lexicon_rate": 0.17991,
+      "clinical_utility": 0.6597
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04556,
+      "safe_non_lexicon_rate": 0.16472,
+      "clinical_utility": 0.6639
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.78855,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.16589,
+      "clinical_utility": 0.666
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.78621,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.16939,
+      "clinical_utility": 0.6653
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.77687,
+      "dangerous_sub_rate": 0.04089,
+      "safe_non_lexicon_rate": 0.18107,
+      "clinical_utility": 0.65829
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.64217
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76869,
+      "dangerous_sub_rate": 0.04439,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.64217
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76752,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.18808,
+      "clinical_utility": 0.64287
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.75,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.76168,
+      "dangerous_sub_rate": 0.04089,
+      "safe_non_lexicon_rate": 0.19626,
+      "clinical_utility": 0.64007
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.62815
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04907,
+      "safe_non_lexicon_rate": 0.18575,
+      "clinical_utility": 0.62815
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.18925,
+      "clinical_utility": 0.64147
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.75,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.03972,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.05,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.18925,
+      "clinical_utility": 0.64147
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.08,
+      "canonical_acc": 0.76636,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.18925,
+      "clinical_utility": 0.64147
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.12,
+      "canonical_acc": 0.76402,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.19276,
+      "clinical_utility": 0.64077
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.8,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75818,
+      "dangerous_sub_rate": 0.03972,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.63797
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.05,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.62745
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.08,
+      "canonical_acc": 0.75467,
+      "dangerous_sub_rate": 0.04322,
+      "safe_non_lexicon_rate": 0.20093,
+      "clinical_utility": 0.62745
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.12,
+      "canonical_acc": 0.7535,
+      "dangerous_sub_rate": 0.04206,
+      "safe_non_lexicon_rate": 0.20327,
+      "clinical_utility": 0.62815
+    },
+    {
+      "min_exact_conf": 0.7,
+      "min_fuzzy_conf": 0.85,
+      "min_similarity": 0.85,
+      "min_margin": 0.16,
+      "canonical_acc": 0.75,
+      "dangerous_sub_rate": 0.03972,
+      "safe_non_lexicon_rate": 0.20911,
+      "clinical_utility": 0.62815
+    }
+  ]
+}

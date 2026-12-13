@@ -1,0 +1,602 @@
+{
+  "elapsed_sec": 284.7,
+  "active_groups_total": 72,
+  "pre_grpo": {
+    "raw": {
+      "n": 856,
+      "strict_exact_acc": 0.6658878504672897,
+      "canonical_acc": 0.7371495327102804,
+      "cer": 0.08224741919106447,
+      "dangerous_sub_rate": 0.04088785046728972,
+      "same_base_dosage_err_rate": 0.0011682242990654205,
+      "safe_non_lexicon_rate": 0.2207943925233645,
+      "pharmacist_catch_share_of_errors": 0.84,
+      "clinical_utility": 0.6106308411214953,
+      "counts": {
+        "correct_exact": 631,
+        "dangerous_drug_sub": 35,
+        "same_base_dosage_err": 1,
+        "safe_non_lexicon": 189
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.7044100467289719,
+          0.7651869158878505
+        ],
+        "dangerous_sub_rate": [
+          0.028008177570093457,
+          0.05376752336448599
+        ],
+        "clinical_utility": [
+          0.5542056074766355,
+          0.6621670560747663
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.8192771084337349,
+          "dangerous_sub_rate": 0.0,
+          "safe_non_lexicon_rate": 0.18072289156626506,
+          "clinical_utility": 0.7831325301204819
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.7867298578199052,
+          "dangerous_sub_rate": 0.03317535545023697,
+          "safe_non_lexicon_rate": 0.17851500789889416,
+          "clinical_utility": 0.6838862559241706
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.4642857142857143,
+          "dangerous_sub_rate": 0.1,
+          "safe_non_lexicon_rate": 0.4357142857142857,
+          "clinical_utility": 0.17714285714285713
+        }
+      }
+    },
+    "force_snap": {
+      "n": 856,
+      "strict_exact_acc": 0.7885514018691588,
+      "canonical_acc": 0.8130841121495327,
+      "cer": 0.0807243188356744,
+      "dangerous_sub_rate": 0.18457943925233644,
+      "same_base_dosage_err_rate": 0.002336448598130841,
+      "safe_non_lexicon_rate": 0.0,
+      "pharmacist_catch_share_of_errors": 0.0,
+      "clinical_utility": 0.4427570093457944,
+      "counts": {
+        "correct_exact": 696,
+        "dangerous_drug_sub": 158,
+        "same_base_dosage_err": 2,
+        "safe_non_lexicon": 0
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.7815420560747663,
+          0.8423189252336449
+        ],
+        "dangerous_sub_rate": [
+          0.15651285046728972,
+          0.21728971962616822
+        ],
+        "clinical_utility": [
+          0.3463785046728972,
+          0.530373831775701
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.0963855421686747,
+          "dangerous_sub_rate": 0.9036144578313253,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": -1.7108433734939759
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.919431279620853,
+          "dangerous_sub_rate": 0.07740916271721959,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": 0.7630331753554502
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.7571428571428571,
+          "dangerous_sub_rate": 0.24285714285714285,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": 0.2714285714285714
+        }
+      }
+    },
+    "risk_calibrated": {
+      "n": 856,
+      "strict_exact_acc": 0.7967289719626168,
+      "canonical_acc": 0.8165887850467289,
+      "cer": 0.06701641563716365,
+      "dangerous_sub_rate": 0.05023364485981308,
+      "same_base_dosage_err_rate": 0.0011682242990654205,
+      "safe_non_lexicon_rate": 0.13200934579439252,
+      "pharmacist_catch_share_of_errors": 0.7197452229299363,
+      "clinical_utility": 0.6891355140186916,
+      "counts": {
+        "correct_exact": 699,
+        "dangerous_drug_sub": 43,
+        "same_base_dosage_err": 1,
+        "safe_non_lexicon": 113
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.7919684579439252,
+          0.8399532710280374
+        ],
+        "dangerous_sub_rate": [
+          0.036214953271028034,
+          0.06658878504672897
+        ],
+        "clinical_utility": [
+          0.6385017523364487,
+          0.7351343457943926
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.8192771084337349,
+          "dangerous_sub_rate": 0.0,
+          "safe_non_lexicon_rate": 0.18072289156626506,
+          "clinical_utility": 0.7831325301204819
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.8641390205371248,
+          "dangerous_sub_rate": 0.03949447077409163,
+          "safe_non_lexicon_rate": 0.0947867298578199,
+          "clinical_utility": 0.7654028436018957
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.6,
+          "dangerous_sub_rate": 0.12857142857142856,
+          "safe_non_lexicon_rate": 0.2714285714285714,
+          "clinical_utility": 0.28857142857142853
+        }
+      }
+    }
+  },
+  "logs": [
+    {
+      "step": 1,
+      "mean_rollout_reward": 0.7364,
+      "pg_loss": -0.0148,
+      "kl": 0.1273,
+      "active_completions": 6
+    },
+    {
+      "step": 2,
+      "mean_rollout_reward": 0.3995,
+      "pg_loss": 0.1185,
+      "kl": 0.0691,
+      "active_completions": 6
+    },
+    {
+      "step": 3,
+      "mean_rollout_reward": 0.556,
+      "pg_loss": -0.061,
+      "kl": 0.094,
+      "active_completions": 12
+    },
+    {
+      "step": 4,
+      "mean_rollout_reward": 0.7146,
+      "pg_loss": -0.2462,
+      "kl": 0.1565,
+      "active_completions": 6
+    },
+    {
+      "step": 5,
+      "mean_rollout_reward": 0.1717,
+      "pg_loss": 0.2156,
+      "kl": 0.5565,
+      "active_completions": 12
+    },
+    {
+      "step": 6,
+      "mean_rollout_reward": 0.8796,
+      "pg_loss": -0.1132,
+      "kl": 0.0447,
+      "active_completions": 6
+    },
+    {
+      "step": 7,
+      "mean_rollout_reward": 0.5384,
+      "pg_loss": -0.0856,
+      "kl": 0.0078,
+      "active_completions": 18
+    },
+    {
+      "step": 8,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 9,
+      "mean_rollout_reward": 0.7158,
+      "pg_loss": -0.2051,
+      "kl": 0.0891,
+      "active_completions": 6
+    },
+    {
+      "step": 10,
+      "mean_rollout_reward": 0.6125,
+      "pg_loss": -0.103,
+      "kl": 0.0163,
+      "active_completions": 18
+    },
+    {
+      "step": 11,
+      "mean_rollout_reward": 0.7884,
+      "pg_loss": -0.177,
+      "kl": 0.2851,
+      "active_completions": 6
+    },
+    {
+      "step": 12,
+      "mean_rollout_reward": 0.8306,
+      "pg_loss": -0.0966,
+      "kl": 0.0353,
+      "active_completions": 6
+    },
+    {
+      "step": 13,
+      "mean_rollout_reward": 0.4718,
+      "pg_loss": -0.0607,
+      "kl": 0.0073,
+      "active_completions": 18
+    },
+    {
+      "step": 14,
+      "mean_rollout_reward": 0.6604,
+      "pg_loss": -0.1554,
+      "kl": 0.0642,
+      "active_completions": 18
+    },
+    {
+      "step": 15,
+      "mean_rollout_reward": 0.8321,
+      "pg_loss": -0.0369,
+      "kl": 0.0192,
+      "active_completions": 6
+    },
+    {
+      "step": 16,
+      "mean_rollout_reward": 0.8292,
+      "pg_loss": -0.1761,
+      "kl": 0.0072,
+      "active_completions": 12
+    },
+    {
+      "step": 17,
+      "mean_rollout_reward": 0.9571,
+      "pg_loss": -0.026,
+      "kl": 0.027,
+      "active_completions": 6
+    },
+    {
+      "step": 18,
+      "mean_rollout_reward": 0.6889,
+      "pg_loss": 0.2103,
+      "kl": 0.3629,
+      "active_completions": 6
+    },
+    {
+      "step": 19,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 20,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 21,
+      "mean_rollout_reward": 0.8202,
+      "pg_loss": 0.359,
+      "kl": 407.8176,
+      "active_completions": 6
+    },
+    {
+      "step": 22,
+      "mean_rollout_reward": 0.7057,
+      "pg_loss": -0.0011,
+      "kl": 0.0083,
+      "active_completions": 6
+    },
+    {
+      "step": 23,
+      "mean_rollout_reward": 0.9397,
+      "pg_loss": -0.0455,
+      "kl": 0.0913,
+      "active_completions": 6
+    },
+    {
+      "step": 24,
+      "mean_rollout_reward": 0.7009,
+      "pg_loss": -0.1181,
+      "kl": 0.1194,
+      "active_completions": 12
+    },
+    {
+      "step": 25,
+      "mean_rollout_reward": 0.7439,
+      "pg_loss": -0.4104,
+      "kl": 0.0462,
+      "active_completions": 12
+    },
+    {
+      "step": 26,
+      "mean_rollout_reward": 0.875,
+      "pg_loss": -0.1963,
+      "kl": 0.003,
+      "active_completions": 6
+    },
+    {
+      "step": 27,
+      "mean_rollout_reward": 0.7225,
+      "pg_loss": -0.0622,
+      "kl": 0.024,
+      "active_completions": 12
+    },
+    {
+      "step": 28,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 29,
+      "mean_rollout_reward": 0.6166,
+      "pg_loss": -0.0642,
+      "kl": 0.0299,
+      "active_completions": 6
+    },
+    {
+      "step": 30,
+      "mean_rollout_reward": 0.8688,
+      "pg_loss": 0.0254,
+      "kl": 0.0234,
+      "active_completions": 6,
+      "val_raw_acc": 0.741822429906542,
+      "val_raw_dang_sub": 0.0397196261682243,
+      "val_raw_utility": 0.618341121495327,
+      "val_cal_acc": 0.8154205607476636,
+      "val_cal_dang_sub": 0.05023364485981308,
+      "val_cal_utility": 0.687733644859813
+    },
+    {
+      "step": 31,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 32,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 33,
+      "mean_rollout_reward": 0.9509,
+      "pg_loss": -0.1859,
+      "kl": 0.0166,
+      "active_completions": 6
+    },
+    {
+      "step": 34,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 35,
+      "mean_rollout_reward": 0.3061,
+      "pg_loss": 0.1413,
+      "kl": 1.0262,
+      "active_completions": 12
+    },
+    {
+      "step": 36,
+      "mean_rollout_reward": 0.7054,
+      "pg_loss": -0.243,
+      "kl": 0.0773,
+      "active_completions": 12
+    },
+    {
+      "step": 37,
+      "mean_rollout_reward": 0.5862,
+      "pg_loss": -0.048,
+      "kl": 0.0447,
+      "active_completions": 18
+    },
+    {
+      "step": 38,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 39,
+      "mean_rollout_reward": 0.5,
+      "pg_loss": -0.1196,
+      "kl": 0.1737,
+      "active_completions": 6
+    },
+    {
+      "step": 40,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 41,
+      "mean_rollout_reward": 0.75,
+      "pg_loss": -0.2894,
+      "kl": 0.0224,
+      "active_completions": 6
+    },
+    {
+      "step": 42,
+      "mean_rollout_reward": 0.4549,
+      "pg_loss": -0.048,
+      "kl": 0.0794,
+      "active_completions": 18
+    },
+    {
+      "step": 43,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 44,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 45,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 46,
+      "mean_rollout_reward": 0.5312,
+      "pg_loss": -0.0726,
+      "kl": 0.0433,
+      "active_completions": 6
+    },
+    {
+      "step": 47,
+      "mean_rollout_reward": -0.625,
+      "pg_loss": -0.022,
+      "kl": 0.0472,
+      "active_completions": 12
+    },
+    {
+      "step": 48,
+      "mean_rollout_reward": 0.25,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 49,
+      "mean_rollout_reward": 0.8958,
+      "pg_loss": -0.1364,
+      "kl": 0.1084,
+      "active_completions": 6
+    },
+    {
+      "step": 50,
+      "mean_rollout_reward": 0.7361,
+      "pg_loss": -0.2672,
+      "kl": 0.0359,
+      "active_completions": 6
+    },
+    {
+      "step": 51,
+      "mean_rollout_reward": 0.5488,
+      "pg_loss": -0.4063,
+      "kl": 0.3716,
+      "active_completions": 6
+    },
+    {
+      "step": 52,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 53,
+      "mean_rollout_reward": 0.4574,
+      "pg_loss": -0.1642,
+      "kl": 0.0383,
+      "active_completions": 12
+    },
+    {
+      "step": 54,
+      "mean_rollout_reward": 0.9587,
+      "pg_loss": -0.0367,
+      "kl": 0.0033,
+      "active_completions": 6
+    },
+    {
+      "step": 55,
+      "mean_rollout_reward": 0.7054,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0
+    },
+    {
+      "step": 56,
+      "mean_rollout_reward": 0.0753,
+      "pg_loss": -0.0889,
+      "kl": 0.0669,
+      "active_completions": 18
+    },
+    {
+      "step": 57,
+      "mean_rollout_reward": 0.7768,
+      "pg_loss": -0.1914,
+      "kl": 0.0218,
+      "active_completions": 12
+    },
+    {
+      "step": 58,
+      "mean_rollout_reward": 0.401,
+      "pg_loss": -0.1814,
+      "kl": 0.3661,
+      "active_completions": 18
+    },
+    {
+      "step": 59,
+      "mean_rollout_reward": 0.5114,
+      "pg_loss": -0.0841,
+      "kl": 0.0131,
+      "active_completions": 12
+    },
+    {
+      "step": 60,
+      "mean_rollout_reward": 1.0,
+      "pg_loss": 0.0,
+      "kl": 0.0,
+      "active_completions": 0,
+      "val_raw_acc": 0.7429906542056075,
+      "val_raw_dang_sub": 0.038551401869158876,
+      "val_raw_utility": 0.6218457943925233,
+      "val_cal_acc": 0.8165887850467289,
+      "val_cal_dang_sub": 0.04906542056074766,
+      "val_cal_utility": 0.6912383177570094
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "base_model": "microsoft/trocr-large-handwritten",
+  "trainable_params": 11436032,
+  "total_params": 569662464,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.9431,
+      "epoch_sec": 543.4,
+      "raw_acc": 0.6671,
+      "cal_acc_default": 0.7792,
+      "cal_dangerous_sub_default": 0.0491,
+      "cal_utility_default": 0.646
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3873,
+      "epoch_sec": 544.0,
+      "raw_acc": 0.7371,
+      "cal_acc_default": 0.8166,
+      "cal_dangerous_sub_default": 0.0502,
+      "cal_utility_default": 0.6891
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2284,
+      "epoch_sec": 576.5,
+      "raw_acc": 0.7652,
+      "cal_acc_default": 0.8306,
+      "cal_dangerous_sub_default": 0.0607,
+      "cal_utility_default": 0.687
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "model": "easyocr",
+  "elapsed_sec": 65.44,
+  "ms_per_image": 76.45,
+  "mean_confidence": 0.334,
+  "modes": {
+    "raw": {
+      "n": 856,
+      "strict_exact_acc": 0.02219626168224299,
+      "canonical_acc": 0.04672897196261682,
+      "cer": 0.6278558131663564,
+      "dangerous_sub_rate": 0.0011682242990654205,
+      "same_base_dosage_err_rate": 0.0,
+      "safe_non_lexicon_rate": 0.9521028037383178,
+      "pharmacist_catch_share_of_errors": 0.9987745098039216,
+      "clinical_utility": -0.14602803738317757,
+      "counts": {
+        "correct_exact": 40,
+        "dangerous_drug_sub": 1,
+        "same_base_dosage_err": 0,
+        "safe_non_lexicon": 815
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.03271028037383177,
+          0.06074766355140187
+        ],
+        "dangerous_sub_rate": [
+          0.0,
+          0.0035046728971962616
+        ],
+        "clinical_utility": [
+          -0.16285046728971964,
+          -0.12850467289719625
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.07228915662650602,
+          "dangerous_sub_rate": 0.0,
+          "safe_non_lexicon_rate": 0.927710843373494,
+          "clinical_utility": -0.11325301204819273
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.04739336492890995,
+          "dangerous_sub_rate": 0.001579778830963665,
+          "safe_non_lexicon_rate": 0.9510268562401264,
+          "clinical_utility": -0.14597156398104263
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.02857142857142857,
+          "dangerous_sub_rate": 0.0,
+          "safe_non_lexicon_rate": 0.9714285714285714,
+          "clinical_utility": -0.16571428571428568
+        }
+      }
+    },
+    "force_snap": {
+      "n": 856,
+      "strict_exact_acc": 0.25817757009345793,
+      "canonical_acc": 0.27102803738317754,
+      "cer": 0.5708241665256388,
+      "dangerous_sub_rate": 0.7254672897196262,
+      "same_base_dosage_err_rate": 0.0035046728971962616,
+      "safe_non_lexicon_rate": 0.0,
+      "pharmacist_catch_share_of_errors": 0.0,
+      "clinical_utility": -1.1816588785046729,
+      "counts": {
+        "correct_exact": 232,
+        "dangerous_drug_sub": 621,
+        "same_base_dosage_err": 3,
+        "safe_non_lexicon": 0
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.24065420560747663,
+          0.29906542056074764
+        ],
+        "dangerous_sub_rate": [
+          0.697429906542056,
+          0.7558411214953271
+        ],
+        "clinical_utility": [
+          -1.2727803738317758,
+          -1.0957943925233644
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.04819277108433735,
+          "dangerous_sub_rate": 0.9518072289156626,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": -1.855421686746988
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.2938388625592417,
+          "dangerous_sub_rate": 0.7014218009478673,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": -1.1113744075829384
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.3,
+          "dangerous_sub_rate": 0.7,
+          "safe_non_lexicon_rate": 0.0,
+          "clinical_utility": -1.1
+        }
+      }
+    },
+    "risk_calibrated": {
+      "n": 856,
+      "strict_exact_acc": 0.04322429906542056,
+      "canonical_acc": 0.05724299065420561,
+      "cer": 0.6310712472499577,
+      "dangerous_sub_rate": 0.008177570093457943,
+      "same_base_dosage_err_rate": 0.002336448598130841,
+      "safe_non_lexicon_rate": 0.9322429906542056,
+      "pharmacist_catch_share_of_errors": 0.9888475836431226,
+      "clinical_utility": -0.1467289719626168,
+      "counts": {
+        "correct_exact": 49,
+        "dangerous_drug_sub": 7,
+        "same_base_dosage_err": 2,
+        "safe_non_lexicon": 798
+      },
+      "ci95": {
+        "canonical_acc": [
+          0.04088785046728972,
+          0.07245911214953268
+        ],
+        "dangerous_sub_rate": [
+          0.002336448598130841,
+          0.014018691588785047
+        ],
+        "clinical_utility": [
+          -0.16951810747663554,
+          -0.1246407710280374
+        ]
+      },
+      "by_stratum": {
+        "non_drug_token": {
+          "n": 83,
+          "canonical_acc": 0.07228915662650602,
+          "dangerous_sub_rate": 0.012048192771084338,
+          "safe_non_lexicon_rate": 0.9156626506024096,
+          "clinical_utility": -0.13493975903614458
+        },
+        "seen_med": {
+          "n": 633,
+          "canonical_acc": 0.061611374407582936,
+          "dangerous_sub_rate": 0.00631911532385466,
+          "safe_non_lexicon_rate": 0.9289099526066351,
+          "clinical_utility": -0.13838862559241705
+        },
+        "unseen_oov_med": {
+          "n": 140,
+          "canonical_acc": 0.02857142857142857,
+          "dangerous_sub_rate": 0.014285714285714285,
+          "safe_non_lexicon_rate": 0.9571428571428572,
+          "clinical_utility": -0.19142857142857142
+        }
+      }
+    }
+  }
+}

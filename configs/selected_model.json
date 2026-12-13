@@ -1,0 +1,11 @@
+{
+  "base_model": "microsoft/trocr-large-handwritten",
+  "adapter_dir": "checkpoints/best_adapter",
+  "use_ink_crop": true,
+  "decoder": {
+    "min_exact_conf": 0.25,
+    "min_fuzzy_conf": 0.45,
+    "min_similarity": 0.75,
+    "min_margin": 0.12
+  }
+}

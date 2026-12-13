@@ -1,0 +1,24 @@
+# STRICT: Never share assessment dataset images or row-level ground-truth labels publicly
+Dataset/
+Dataset.zip
+data/
+results/val_raw_*.csv
+configs/all_train_labels_lexicon.txt
+
+# Local virtual environments and caches
+.venv/
+.venv_clean_test/
+.uv_cache/
+.hf_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore intermediate checkpoints & verbose PEFT auto-generated cards; track only final selected adapter weights
+checkpoints/*
+!checkpoints/best_adapter/
+checkpoints/best_adapter/README.md
+checkpoints/best_adapter/grpo_meta.json
+runs/
+.DS_Store
+Thumbs.db
